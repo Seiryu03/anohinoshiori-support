@@ -1,0 +1,16 @@
+/* アプリの中とウェブの両方で、日記と同じ紙の色で読みやすく表示します。 */
+:root{color-scheme:light dark;--paper:#f8eddd;--ink:#271e18;--sub:#64513f;--edge:#d8bfa3;--accent:#964217;--card:#fff9ef}
+@media(prefers-color-scheme:dark){:root{--paper:#1c120b;--ink:#fff5e7;--sub:#d8c0a5;--edge:#5f422d;--accent:#ffb17a;--card:#33231a}}
+*{box-sizing:border-box}
+body{margin:auto;background:var(--paper);color:var(--ink);max-width:44rem;padding:0 clamp(1.3rem,5vw,3rem) 4rem;font: -apple-system-body;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;line-height:1.85;overflow-wrap:anywhere}
+header,footer{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.5em;padding:1rem 0;border-bottom:1px solid var(--edge);font-size:.9rem}
+header b{display:flex;align-items:center;gap:.6em;letter-spacing:.04em}
+header b:before{content:"";width:.8rem;height:1.25rem;background:#c75429;clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
+h1{font-size:clamp(1.4rem,6.6vw,2.1rem);line-height:1.45;margin:1.3em 0 .6em}
+h2{font-size:1.16rem;line-height:1.55;margin:1.6em 0 .55em}
+p{margin:.6em 0}a{color:var(--accent);text-underline-offset:.26em}
+.lead{color:var(--sub);margin-bottom:1.6em}
+section{border-top:1px solid var(--edge);margin:1.6em 0}
+aside{background:var(--card);padding:1.2rem 1.3rem;border-radius:1.2rem;margin:1.8rem 0}
+aside h2{margin-top:0}aside p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--edge);border-bottom:0;color:var(--sub);margin-top:2.5em}
